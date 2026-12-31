@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/moyanovo/harbourline-perps-week01/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/moyanovo/harbourline-perps-week01/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+
 # Harbourline Perps — predicted-perps-week-01
 
 Live crypto perpetuals bot for the make.fun Witnessed Ghost League race on
